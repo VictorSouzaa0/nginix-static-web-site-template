@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+}
+
+.container {
+
+    margin: 50px auto;
+    border-radius: 10px;
+    padding: 25px;
+    background-color: white;
+    box-shadow: 10px 5px 5px black;
+    margin-left: 500px;
+    margin-right: 500px;
+}
+
+form {
+    display: flex;
+    margin-left: 10%;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    gap: auto;
+}
+
+h1 {
+    font-size: 60px;
+    text-align: center;
+}
+
+input {
+    min-width: 70%;
+    height: 40px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    font-size: 20px;
+    margin-left: 1rem;
+}
+button:hover {
+    background-color: azure;
+    color: black;
+    cursor: pointer;
+}
+
+
+li {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    background-color: #e3e7eb;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+
+p {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 30px;
+    color: green;
+}
+
+.concluir {
+    padding: 12px 18px;
+    background-color: green;
+    color: white;
+    margin-left: 10px;
+    border-radius:  10px;
+    justify-content: flex-end;
+}
+.concluir:hover {
+    background-color:mintcream;
+    color: black;
+    cursor: pointer;
+}
+
+.excluir {
+    padding: 12px 18px;
+    background-color: red;
+    color: white;
+    border-radius: 10px;
+    justify-content: flex-end;
+}
+
+.excluir:hover {
+    background-color: rgb(255, 227, 227);
+    color: black;
+    cursor: pointer;
+}
+
+.textTask {
+    text-decoration: line-through;
+    color: grey;
+}
+
+#listaTarefas {
+    margin-top: 3rem;
+    font-size: 20px;
+    text-align: center;
+}
+
+select {
+    padding: 12px;
+    font-size: 15px;
+    margin-top: 50px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 600px) {
+    .container {
+        display:block;
+
+    }
+}
