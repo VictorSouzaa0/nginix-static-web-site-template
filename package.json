@@ -1,0 +1,17 @@
+{
+  "name": "meu-projeto",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^28.0.1",
+    "vite": "^6.0.2"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
